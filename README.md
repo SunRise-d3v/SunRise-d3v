@@ -25,7 +25,7 @@ I love playing games! I also hate Python and Rust.
   <tr>
     <td valign="top" width="50%">
       <h3>Languages</h3>
-      <img src="https://skillicons.dev/icons?i=cs,cpp,java,lua&perline=8" />
+      <img src="https://skillicons.dev/icons?i=c,cs,lua&perline=8" />
     </td>
     <td valign="top" width="50%">
       <h3>Tools</h3>
